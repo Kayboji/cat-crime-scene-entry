@@ -2849,6 +2849,6 @@ vYik6HkGnpkcdakMbHnbQgI1f5eefrSSRxP1UA+opzRkdqjOR3oTsBDJZkjMZz7Gqk8bxk70K4rUXdnI
 RxzUrLIB61PNY20h3RSeW3tVV4r22OeJV9apNPYBGXIwy5/CojGByrEVPDdxMcSqYz7intCjjchBFDbW49yrskPcGgmZRhlyPapD
 FIvTkVE0ssfbNO9xCiUj7w/CnLKpPBpiOsmQVOaURbuB0NDVgWp//9k="""
 os.makedirs("/output", exist_ok=True)
-with open("/output/entry.jpg", "wb") as f:
+with open("/output/entry.png", "wb") as f:
     f.write(base64.b64decode(IMG_B64))
-print("wrote /output/entry.jpg")
+print("wrote /output/entry.png")
