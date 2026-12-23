@@ -9,5 +9,5 @@ Entry for https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f64
 A chubby orange cat caught red-handed: toppled fishbowl, spilled milk,
 flour paw prints leading straight to the culprit. No words needed.
 
-Run `python3 main.py` to write the artwork to `/output/entry.jpg`
+Run `python3 main.py` to write the artwork to `/output/entry.png`
 (1024x1024 JPEG).
